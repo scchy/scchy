@@ -1,0 +1,39 @@
+name: generate summary cards
+
+# 生成 GitHub 数据卡片并推送到 summary-cards 分支
+# README 通过 raw.githubusercontent.com 引用，不依赖任何第三方托管服务
+on:
+  schedule:
+    - cron: "30 0 * * *" # daily, staggered with the snake (00:00)
+  workflow_dispatch:
+  # first run / re-run when this workflow file itself changes
+  # (generated cards live on another branch, so no trigger loop)
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/summary-cards.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: summary-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-github-profile-summary-cards
+    timeout-minutes: 15
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: "summary-cards"
+          TIME_ZONE: "Asia/Shanghai"
+          AUTO_PUSH: true
+          # THEME left empty = generate every theme
+          # (README uses github / github_dark via <picture>)
