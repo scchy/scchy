@@ -2,13 +2,14 @@ name: generate summary cards
 
 # 生成 GitHub 数据卡片并提交到 main 分支的 profile-summary-card-output/ 目录
 # README 通过 raw.githubusercontent.com 引用，不依赖任何第三方托管服务
-# 注意：该 action 只会提交到当前 checkout 的分支，所以必须先 actions/checkout
+# 注意：该 action 每次运行会先清空整个输出目录，且 THEME 只支持单主题，
+#       无法只生成明暗两套 —— 因此生成全部后用 find 只保留 README 引用的
+#       github / github_dark 两个主题，再自己控制提交
 on:
   schedule:
     - cron: "30 0 * * *" # daily, staggered with the snake (00:00)
   workflow_dispatch:
   # first run / re-run when this workflow file itself changes
-  # (bot commits only touch profile-summary-card-output/, so no trigger loop)
   push:
     branches:
       - main
@@ -34,8 +35,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: "main" # only used for preview markdown links
           TIME_ZONE: "Asia/Shanghai"
-          AUTO_PUSH: true
-          # THEME left empty = generate every theme
-          # (README uses github / github_dark via <picture>)
+          AUTO_PUSH: false # 由下面的 prune + Commit & Push 接管提交
+      - name: Keep only used themes
+        run: >
+          find profile-summary-card-output -mindepth 1 -maxdepth 1
+          ! -name github ! -name github_dark -exec rm -rf {} +
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A .
+          if git commit -m "Generate profile summary cards"; then
+            git push || (git pull --rebase && git push)
+          fi

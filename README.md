@@ -16,9 +16,9 @@
 
 <!-- 贪吃蛇：吃掉贡献格子，由 GitHub Actions 每日自动生成 -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/scchy/scchy/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/scchy/scchy/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/snake/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/snake/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/scchy/scchy/main/snake/github-contribution-grid-snake.svg">
 </picture>
 
 ## 👋 Hello, 我是 Scc_hy
@@ -56,9 +56,8 @@
 
 ## 📊 GitHub 统计 Stats
 
-<!-- 统计卡片由 Actions 每日生成并提交到 main 分支（零第三方运行时依赖）
-     明暗自适应：浅色模式用 github 主题，深色模式用 github_dark 主题
-     3D 贡献图由 Actions 生成并提交到 main 分支的 profile-3d-contrib/ 目录 -->
+<!-- 所有统计图（卡片/3D/贪吃蛇）均由 Actions 每日生成并提交到 main 分支，
+     仓库只保留 README 实际引用的文件（明暗双主题、零第三方运行时依赖） -->
 <div align="center">
 
 <picture>
