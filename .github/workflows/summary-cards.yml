@@ -1,13 +1,14 @@
 name: generate summary cards
 
-# 生成 GitHub 数据卡片并推送到 summary-cards 分支
+# 生成 GitHub 数据卡片并提交到 main 分支的 profile-summary-card-output/ 目录
 # README 通过 raw.githubusercontent.com 引用，不依赖任何第三方托管服务
+# 注意：该 action 只会提交到当前 checkout 的分支，所以必须先 actions/checkout
 on:
   schedule:
     - cron: "30 0 * * *" # daily, staggered with the snake (00:00)
   workflow_dispatch:
   # first run / re-run when this workflow file itself changes
-  # (generated cards live on another branch, so no trigger loop)
+  # (bot commits only touch profile-summary-card-output/, so no trigger loop)
   push:
     branches:
       - main
@@ -27,12 +28,13 @@ jobs:
     name: generate-github-profile-summary-cards
     timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v5
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: "summary-cards"
+          BRANCH_NAME: "main" # only used for preview markdown links
           TIME_ZONE: "Asia/Shanghai"
           AUTO_PUSH: true
           # THEME left empty = generate every theme

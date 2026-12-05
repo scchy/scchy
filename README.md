@@ -56,32 +56,32 @@
 
 ## 📊 GitHub 统计 Stats
 
-<!-- 统计卡片由 Actions 每日生成并推送到 summary-cards 分支（零第三方运行时依赖）
+<!-- 统计卡片由 Actions 每日生成并提交到 main 分支（零第三方运行时依赖）
      明暗自适应：浅色模式用 github 主题，深色模式用 github_dark 主题
      3D 贡献图由 Actions 生成并提交到 main 分支的 profile-3d-contrib/ 目录 -->
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github_dark/0-profile-details.svg">
-  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github/0-profile-details.svg" alt="profile details">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/0-profile-details.svg">
+  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/0-profile-details.svg" alt="profile details">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github_dark/3-stats.svg">
-  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github/3-stats.svg" alt="stats">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github_dark/1-repos-per-language.svg">
-  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github/1-repos-per-language.svg" alt="repos per language">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github_dark/2-most-commit-language.svg">
-  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github/2-most-commit-language.svg" alt="most commit language">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/3-stats.svg">
+  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/3-stats.svg" alt="stats">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github_dark/4-productive-time.svg">
-  <img width="98%" src="https://raw.githubusercontent.com/scchy/scchy/summary-cards/profile-summary-card-output/github/4-productive-time.svg" alt="productive time">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/1-repos-per-language.svg">
+  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/1-repos-per-language.svg" alt="repos per language">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/2-most-commit-language.svg">
+  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="most commit language">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/4-productive-time.svg">
+  <img width="98%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/4-productive-time.svg" alt="productive time">
 </picture>
 
 ### 🧊 3D 贡献图
