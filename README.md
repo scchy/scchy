@@ -4,8 +4,8 @@
 
 <!-- 打字机效果：明暗两种主题，文字内容可自行修改（行之间用 ; 分隔） -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Hello%2C+World%21+%E6%88%91%E6%98%AF+Scc+%F0%9F%91%8B;%24+whoami+-%3E+%E4%B8%80%E4%B8%AA%E5%96%9C%E6%AC%A2%E9%80%A0%E8%BD%AE%E5%AD%90%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85;while+%28true%29+%7B+code%28%29+%7D;%E2%AD%90+%E7%9B%AE%E6%A0%87+1%2C000%2C000+stars%EF%BC%8C%E6%AD%A3%E5%9C%A8%E8%B7%AF%E4%B8%8A%E2%80%A6">
-  <img height="45" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=0969DA&center=true&vCenter=true&random=false&width=680&lines=Hello%2C+World%21+%E6%88%91%E6%98%AF+Scc+%F0%9F%91%8B;%24+whoami+-%3E+%E4%B8%80%E4%B8%AA%E5%96%9C%E6%AC%A2%E9%80%A0%E8%BD%AE%E5%AD%90%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85;while+%28true%29+%7B+code%28%29+%7D;%E2%AD%90+%E7%9B%AE%E6%A0%87+1%2C000%2C000+stars%EF%BC%8C%E6%AD%A3%E5%9C%A8%E8%B7%AF%E4%B8%8A%E2%80%A6" alt="typing" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Hello%2C+World%21+%E6%88%91%E6%98%AF+Scc_hy+%F0%9F%91%8B;%24+whoami+-%3E+%E4%B8%80%E4%B8%AA%E5%96%9C%E6%AC%A2%E9%80%A0%E8%BD%AE%E5%AD%90%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85;while+%28true%29+%7B+code%28%29+%7D;%E2%AD%90+%E7%9B%AE%E6%A0%87+1%2C000%2C000+stars%EF%BC%8C%E6%AD%A3%E5%9C%A8%E8%B7%AF%E4%B8%8A%E2%80%A6">
+  <img height="45" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=0969DA&center=true&vCenter=true&random=false&width=680&lines=Hello%2C+World%21+%E6%88%91%E6%98%AF+Scc_hy+%F0%9F%91%8B;%24+whoami+-%3E+%E4%B8%80%E4%B8%AA%E5%96%9C%E6%AC%A2%E9%80%A0%E8%BD%AE%E5%AD%90%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85;while+%28true%29+%7B+code%28%29+%7D;%E2%AD%90+%E7%9B%AE%E6%A0%87+1%2C000%2C000+stars%EF%BC%8C%E6%AD%A3%E5%9C%A8%E8%B7%AF%E4%B8%8A%E2%80%A6" alt="typing" />
 </picture>
 
 <!-- 徽章：粉丝数 + 主页访问量 -->
@@ -21,7 +21,7 @@
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/scchy/scchy/output/github-contribution-grid-snake.svg">
 </picture>
 
-## 👋 Hello, 我是 Scc
+## 👋 Hello, 我是 Scc_hy
 
 <!-- ✏️ 把下面的内容改成你自己的信息 -->
 ```text
