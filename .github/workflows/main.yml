@@ -1,6 +1,6 @@
 name: generate snake animation
 
-# 生成贪吃蛇动画并提交到 main 分支的 snake/ 目录（与其余两个 bot 同一模式）
+# 生成贪吃蛇动画并提交到 main 分支的 snake/ 目录（与 summary-cards bot 同一模式）
 on:
   schedule:
     - cron: "0 0 * * *"

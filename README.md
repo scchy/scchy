@@ -32,62 +32,15 @@
 ⚡ 彩蛋            头顶的贪吃蛇是 Actions 每天自动重新生成的
 ```
 
-## 🛠️ 技术栈 Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<a href="https://github.com/scchy?tab=repositories&q=&language=c"><img src="https://skillicons.dev/icons?perline=8&i=c,cpp,java,python,javascript,typescript,go,rust" alt="languages"></a>
-
-**Frontend**
-
-<a href="https://github.com/scchy?tab=repositories&q=&language=html"><img src="https://skillicons.dev/icons?perline=8&i=html,css,react,vue,tailwind" alt="frontend"></a>
-
-**Backend & Data**
-
-<a href="https://github.com/scchy?tab=repositories&q=&language=java"><img src="https://skillicons.dev/icons?perline=8&i=nodejs,spring,mysql,redis,kafka" alt="backend"></a>
-
-**DevOps & Tools**
-
-<a href="https://github.com/scchy?tab=repositories&q=&language=shell"><img src="https://skillicons.dev/icons?perline=8&i=linux,docker,kubernetes,nginx,git,githubactions,vscode,vim" alt="devops"></a>
-
-</div>
-
 ## 📊 GitHub 统计 Stats
 
-<!-- 所有统计图（卡片/3D/贪吃蛇）均由 Actions 每日生成并提交到 main 分支，
+<!-- 所有统计图（卡片/贪吃蛇）均由 Actions 每日生成并提交到 main 分支，
      仓库只保留 README 实际引用的文件（明暗双主题、零第三方运行时依赖） -->
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/0-profile-details.svg">
-  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/0-profile-details.svg" alt="profile details">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/3-stats.svg">
-  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/3-stats.svg" alt="stats">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/1-repos-per-language.svg">
-  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/1-repos-per-language.svg" alt="repos per language">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/2-most-commit-language.svg">
-  <img width="49%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="most commit language">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github_dark/4-productive-time.svg">
-  <img width="98%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/4-productive-time.svg" alt="productive time">
-</picture>
-
-### 🧊 3D 贡献图
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scchy/scchy/main/profile-3d-contrib/profile-night-green.svg">
-  <img width="98%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-3d-contrib/profile-green-animate.svg" alt="3d contribution graph">
+  <img width="90%" src="https://raw.githubusercontent.com/scchy/scchy/main/profile-summary-card-output/github/0-profile-details.svg" alt="profile details">
 </picture>
 
 </div>

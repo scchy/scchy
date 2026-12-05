@@ -3,8 +3,9 @@ name: generate summary cards
 # 生成 GitHub 数据卡片并提交到 main 分支的 profile-summary-card-output/ 目录
 # README 通过 raw.githubusercontent.com 引用，不依赖任何第三方托管服务
 # 注意：该 action 每次运行会先清空整个输出目录，且 THEME 只支持单主题，
-#       无法只生成明暗两套 —— 因此生成全部后用 find 只保留 README 引用的
-#       github / github_dark 两个主题，再自己控制提交
+#       无法只生成明暗两套或指定卡片 —— 因此生成全部后用 find 只保留 README
+#       引用的内容（github / github_dark 两主题下的 0-profile-details.svg），
+#       再自己控制提交
 on:
   schedule:
     - cron: "30 0 * * *" # daily, staggered with the snake (00:00)
@@ -37,10 +38,12 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           TIME_ZONE: "Asia/Shanghai"
           AUTO_PUSH: false # 由下面的 prune + Commit & Push 接管提交
-      - name: Keep only used themes
-        run: >
-          find profile-summary-card-output -mindepth 1 -maxdepth 1
-          ! -name github ! -name github_dark -exec rm -rf {} +
+      - name: Keep only used cards
+        run: |
+          find profile-summary-card-output -mindepth 1 -maxdepth 1 \
+            ! -name github ! -name github_dark -exec rm -rf {} +
+          find profile-summary-card-output -mindepth 2 -maxdepth 2 \
+            ! -name 0-profile-details.svg -delete
       - name: Commit & Push
         run: |
           git config user.name github-actions[bot]
